@@ -1,0 +1,58 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "API Gerenciamento de Pedidos",
+  "collectionId": "tc_collection_1",
+  "dateExported": "2025-12-01",
+  "version": "1.0",
+  "folders": [],
+  "requests": [
+    {
+      "name": "1. Criar Pedido (POST)",
+      "method": "POST",
+      "url": "http://localhost:3000/order",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"numeroPedido\": \"v10089015vdb-01\",\n  \"valorTotal\": 10000,\n  \"dataCriacao\": \"2023-07-19T12:24:11.5299601+00:00\",\n  \"items\": [\n    {\n      \"idItem\": \"2434\",\n      \"quantidadeItem\": 1,\n      \"valorItem\": 1000\n    }\n  ]\n}"
+      }
+    },
+    {
+      "name": "2. Buscar Pedido por ID (GET)",
+      "method": "GET",
+      "url": "http://localhost:3000/order/v10089015vdb-01",
+      "headers": []
+    },
+    {
+      "name": "3. Listar Todos os Pedidos (GET)",
+      "method": "GET",
+      "url": "http://localhost:3000/order/list",
+      "headers": []
+    },
+    {
+      "name": "4. Atualizar Pedido (PUT)",
+      "method": "PUT",
+      "url": "http://localhost:3000/order/v10089015vdb-01",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"numeroPedido\": \"v10089015vdb-01\",\n  \"valorTotal\": 15000,\n  \"dataCriacao\": \"2023-07-19T12:24:11.5299601+00:00\",\n  \"items\": [\n    {\n      \"idItem\": \"2434\",\n      \"quantidadeItem\": 2,\n      \"valorItem\": 7500\n    }\n  ]\n}"
+      }
+    },
+    {
+      "name": "5. Deletar Pedido (DELETE)",
+      "method": "DELETE",
+      "url": "http://localhost:3000/order/v10089015vdb-01",
+      "headers": []
+    }
+  ]
+}
